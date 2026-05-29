@@ -1,0 +1,169 @@
+ <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartão de Visita - Roberta C. de Souza</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #060d1a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Container do Cartão */
+        .card {
+            background: linear-gradient(135deg, #0a1424 0%, #050b14 100%);
+            width: 100%;
+            max-width: 400px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            text-align: center;
+            padding: 40px 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Detalhes Lineares em Dourado (Fundo) */
+        .card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(212,175,55,0.05) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        /* Logo / Mascote */
+        .logo-container {
+            margin-bottom: 20px;
+        }
+
+        /* Representação do triângulo 'A' com o leão */
+        .logo-placeholder {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto;
+            border-left: 3px solid transparent;
+            border-right: 3px solid transparent;
+            border-bottom: 3px solid #d4af37;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            padding-bottom: 5px;
+        }
+
+        /* Texto Principal */
+        .brand-name {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: 4px;
+            margin-top: 10px;
+            text-transform: uppercase;
+        }
+
+        .brand-subtitle {
+            color: #d4af37;
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        .profile-name {
+            color: #ffffff;
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        /* Links e Botões de Ação */
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .btn-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            color: #ffffff;
+            padding: 14px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            letter-spacing: 1px;
+        }
+
+        .btn-link:hover {
+            background: #d4af37;
+            color: #050b14;
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+            transform: translateY(-2px);
+            font-weight: 600;
+        }
+
+        /* Rodapé */
+        .footer {
+            margin-top: 40px;
+            color: rgba(255, 255, 255, 0.3);
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="logo-container">
+            <div class="brand-name">Apex</div>
+            <div class="brand-subtitle">Marketing & Design</div>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid rgba(212, 175, 55, 0.2); margin: 20px 0;">
+
+        <div class="profile-name">Roberta C. de Souza</div>
+        
+        <div class="links-container">
+            <a href="https://wa.me/5500000000000" target="_blank" class="btn-link">
+                WhatsApp Profissional
+            </a>
+
+            <a href="https://instagram.com/ROBERTACSS28" target="_blank" class="btn-link">
+                Instagram @ROBERTACSS28
+            </a>
+
+            <a href="https://x.com/Robertacss28" target="_blank" class="btn-link">
+                Perfil no X
+            </a>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 APEX. Todos os direitos reservados.
+        </div>
+    </div>
+
+</body>
+</html>
